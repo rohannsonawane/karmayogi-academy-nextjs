@@ -92,7 +92,7 @@ const courseLinks = [
   { label: "Talathi Bharti Coaching", href: "/courses/talathi-bharti" },
 ];
 
-export default async function Footer({ logoUrl }) {
+export default async function Footer() {
   const settings = await getSiteSettings();
 
   return (
@@ -125,38 +125,14 @@ export default async function Footer({ logoUrl }) {
                   marginBottom: "1rem",
                 }}
               >
-                {logoUrl ? (
-                  <Image
-                    src={logoUrl}
-                    alt="Karmayogi Academy Logo"
-                    width={46}
-                    height={46}
-                    style={{
-                      borderRadius: 8,
-                      objectFit: "contain",
-                      flexShrink: 0,
-                    }}
-                  />
-                ) : (
-                  <div
-                    style={{
-                      width: 46,
-                      height: 46,
-                      background: "var(--gold)",
-                      borderRadius: 8,
-                      display: "flex",
-                      alignItems: "center",
-                      justifyContent: "center",
-                      color: "var(--navy)",
-                      fontWeight: 800,
-                      fontSize: "1.1rem",
-                      fontFamily: "Playfair Display, serif",
-                      flexShrink: 0,
-                    }}
-                  >
-                    KY
-                  </div>
-                )}
+                <Image
+                  src="/logo.webp"
+                  alt="Karmayogi Academy Logo"
+                  width={72}
+                  height={50}
+                  style={{ objectFit: "contain", flexShrink: 0 }}
+                  unoptimized
+                />
                 <div>
                   <div
                     style={{

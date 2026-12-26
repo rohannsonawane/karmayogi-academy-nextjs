@@ -39,7 +39,7 @@ const navLinks = [
   { label: "Contact", href: "/contact" },
 ];
 
-export default function Header({ logoUrl, phone }) {
+export default function Header({ phone }) {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [coursesOpen, setCoursesOpen] = useState(false);
@@ -199,34 +199,14 @@ export default function Header({ logoUrl, phone }) {
               flexShrink: 0,
             }}
           >
-            {logoUrl ? (
-              <Image
-                src={logoUrl}
-                alt="Karmayogi Academy Logo"
-                width={46}
-                height={46}
-                style={{ borderRadius: 8, objectFit: "contain", flexShrink: 0 }}
-              />
-            ) : (
-              <div
-                style={{
-                  width: 46,
-                  height: 46,
-                  background: "var(--navy)",
-                  borderRadius: 8,
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  color: "var(--gold)",
-                  fontWeight: 800,
-                  fontSize: "1.1rem",
-                  fontFamily: "Playfair Display, serif",
-                  flexShrink: 0,
-                }}
-              >
-                KY
-              </div>
-            )}
+            <Image
+              src="/logo.webp"
+              alt="Karmayogi Academy Logo"
+              width={72}
+              height={50}
+              style={{ objectFit: "contain", flexShrink: 0 }}
+              unoptimized
+            />
             <div>
               <div
                 style={{
