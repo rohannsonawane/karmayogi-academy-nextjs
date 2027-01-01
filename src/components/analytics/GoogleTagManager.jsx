@@ -1,7 +1,7 @@
 import Script from 'next/script';
 
-const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID;
-const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
+const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || 'GTM-WC9TFBFV';
+const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || 'G-N41MQY6VW4';
 
 export function GoogleTagManagerHead() {
   if (!GTM_ID) return null;

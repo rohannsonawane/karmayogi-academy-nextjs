@@ -36,6 +36,9 @@ export const metadata = {
   'ASO coaching Nashik',
   'Karmayogi Academy',
   'MPSC preparation'],
+  verification: {
+    google: 'Bps72XhS8HF48Ge3yuKyAHhtmPfcyGI4YoM_QJkSKJQ',
+  },
 
   authors: [{ name: 'Karmayogi Academy Nashik' }],
   openGraph: {
